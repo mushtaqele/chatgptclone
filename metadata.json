@@ -1,0 +1,5 @@
+{
+  "name": "ChatGPT Clone",
+  "description": "A modern, responsive clone of the ChatGPT interface, powered by the Gemini API for intelligent, streaming conversations. Built with React, TypeScript, and Tailwind CSS.",
+  "requestFramePermissions": []
+}
